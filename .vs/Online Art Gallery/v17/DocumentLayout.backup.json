@@ -1,0 +1,1291 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\shared\\user_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\shared\\user_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\admin\\addproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\admin\\addproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\user\\thankyou.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\user\\thankyou.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\home\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\home\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\home\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\home\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\home\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\home\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\user\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\user\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\user\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\user\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\user\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\user\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\models\\data\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\models\\data\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\models\\data\\userorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\models\\data\\userorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\helpers\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\helpers\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\user\\ordersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\user\\ordersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\migrations\\20250703094441_art.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\migrations\\20250703094441_art.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\admin\\orderlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\admin\\orderlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\models\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\models\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\online art gallery.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\online art gallery.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\models\\data\\addressinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\models\\data\\addressinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\models\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\models\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\models\\data\\contactformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\models\\data\\contactformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\models\\data\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\models\\data\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\models\\data\\ordersummaryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\models\\data\\ordersummaryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\admin\\userdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\admin\\userdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\admin\\orderconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\admin\\orderconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\user\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\user\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250703022330_art.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\models\\data\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\models\\data\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702120937_art.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\admin\\productlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\admin\\productlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702040854_art.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702033723_art.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702024908_art.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\user\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\user\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\admin\\contactsubmissions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\admin\\contactsubmissions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\admin\\contactmessage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\admin\\contactmessage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\admin\\userslist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\admin\\userslist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\admin\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\admin\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\admin\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\models\\data\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\models\\data\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\areas\\identity\\pages\\account\\registerconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\areas\\identity\\pages\\account\\registerconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\user\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\user\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\admin\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\areas\\identity\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\areas\\identity\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\areas\\identity\\pages\\account\\confirmemail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\areas\\identity\\pages\\account\\confirmemail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\CRUD(H)\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250625061228_ninit-mig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\areas\\identity\\pages\\account\\loginwith2fa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\areas\\identity\\pages\\account\\loginwith2fa.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\home\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\home\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\models\\data\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\models\\data\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\home\\blog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\home\\blog.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\views\\home\\blog_detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\views\\home\\blog_detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\eproj\\e_project\\Online Art Gallery\\Online Art Gallery\\Views\\Admin\\table.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|c:\\users\\ak system\\desktop\\online art gallery(final)\\online art gallery\\migrations\\20250703094441_art.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{352AEA53-4840-4AF5-828C-046FAF750902}|Online Art Gallery\\Online Art Gallery.csproj|solutionrelative:online art gallery\\migrations\\20250703094441_art.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddProduct.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\AddProduct.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Admin\\AddProduct.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\AddProduct.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Admin\\AddProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T03:33:37.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Online Art Gallery\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAAAPYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T09:52:08.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAACsGAAAAAAAAAAAowEAGAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-24T09:54:14.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "user_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Shared\\user_Layout.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Shared\\user_Layout.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Shared\\user_Layout.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Shared\\user_Layout.cshtml",
+              "ViewState": "AgIAANsAAAAAAAAAAAAqwPMAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T02:02:08.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAAAHoAAAB3AQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T12:51:44.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-26T15:49:00.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ThankYou.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\ThankYou.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\User\\ThankYou.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\ThankYou.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\User\\ThankYou.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-03T10:03:53.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "product.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\product.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Home\\product.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\product.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Home\\product.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T12:45:17.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\detail.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Home\\detail.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\detail.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Home\\detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-16T07:21:32.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "cart.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\cart.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Home\\cart.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\cart.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Home\\cart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-16T07:25:34.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-06T08:27:30.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\index.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Home\\index.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\index.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Home\\index.cshtml",
+              "ViewState": "AgIAACsGAAAAAAAAAAAowFMGAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T20:48:12.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "about.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\about.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Home\\about.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\about.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Home\\about.cshtml",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAkwP8AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-16T07:22:32.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwCwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-24T09:45:23.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\appsettings.json",
+              "RelativeDocumentMoniker": "Online Art Gallery\\appsettings.json",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\appsettings.json",
+              "RelativeToolTip": "Online Art Gallery\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-13T07:37:12.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Online Art Gallery\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAawB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T13:04:45.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "about.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\about.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\User\\about.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\about.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\User\\about.cshtml",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAkwAcBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-05T18:36:14.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAmwM0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T08:35:38.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-24T08:49:32.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "product.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\product.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\User\\product.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\product.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\User\\product.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADMAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-29T11:49:45.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAQwFQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-24T08:35:23.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Online Art Gallery\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowFkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T09:51:37.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "cart.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\cart.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\User\\cart.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\cart.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\User\\cart.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAQwGIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-28T11:14:57.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Models\\Data\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\OrderItem.cs",
+              "RelativeToolTip": "Online Art Gallery\\Models\\Data\\OrderItem.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvxMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T08:47:31.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserOrder.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\UserOrder.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Models\\Data\\UserOrder.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\UserOrder.cs",
+              "RelativeToolTip": "Online Art Gallery\\Models\\Data\\UserOrder.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvxMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T08:47:07.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SessionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Helpers\\SessionExtensions.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Helpers\\SessionExtensions.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Helpers\\SessionExtensions.cs",
+              "RelativeToolTip": "Online Art Gallery\\Helpers\\SessionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T09:39:52.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Program.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Program.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Program.cs",
+              "RelativeToolTip": "Online Art Gallery\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAADIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T06:27:28.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OrderSuccess.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\OrderSuccess.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\User\\OrderSuccess.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\OrderSuccess.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\User\\OrderSuccess.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-03T13:12:03.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\Orders.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Admin\\Orders.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\Orders.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Admin\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-03T08:56:49.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20250703094441_art.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Migrations\\20250703094441_art.Designer.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Migrations\\20250703094441_art.Designer.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Migrations\\20250703094441_art.Designer.cs",
+              "RelativeToolTip": "Online Art Gallery\\Migrations\\20250703094441_art.Designer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAApwA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T10:27:37.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "20250703094441_art.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Migrations\\20250703094441_art.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Migrations\\20250703094441_art.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Migrations\\20250703094441_art.cs",
+              "RelativeToolTip": "Online Art Gallery\\Migrations\\20250703094441_art.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T09:44:41.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OrderList.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\OrderList.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Admin\\OrderList.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\OrderList.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Admin\\OrderList.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAgwCUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-03T08:38:31.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Models\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Online Art Gallery\\Models\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T07:54:22.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AddressInfoDto.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\AddressInfoDto.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Models\\Data\\AddressInfoDto.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\AddressInfoDto.cs",
+              "RelativeToolTip": "Online Art Gallery\\Models\\Data\\AddressInfoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T08:51:39.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\Product.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Models\\Data\\Product.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\Product.cs",
+              "RelativeToolTip": "Online Art Gallery\\Models\\Data\\Product.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T04:32:51.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Online Art Gallery.csproj",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Online Art Gallery.csproj",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Online Art Gallery.csproj",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Online Art Gallery.csproj",
+              "RelativeToolTip": "Online Art Gallery\\Online Art Gallery.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-13T07:52:42.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ContactFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\ContactFormViewModel.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Models\\Data\\ContactFormViewModel.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\ContactFormViewModel.cs",
+              "RelativeToolTip": "Online Art Gallery\\Models\\Data\\ContactFormViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T10:06:50.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\CartItem.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Models\\Data\\CartItem.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\CartItem.cs",
+              "RelativeToolTip": "Online Art Gallery\\Models\\Data\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T02:16:14.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "OrderSummaryViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\OrderSummaryViewModel.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Models\\Data\\OrderSummaryViewModel.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\OrderSummaryViewModel.cs",
+              "RelativeToolTip": "Online Art Gallery\\Models\\Data\\OrderSummaryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T08:21:48.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "OrderConfirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\OrderConfirmation.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Admin\\OrderConfirmation.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\OrderConfirmation.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Admin\\OrderConfirmation.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAgwBcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-03T08:34:25.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\UserDetails.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Admin\\UserDetails.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\UserDetails.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Admin\\UserDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-28T12:29:27.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\checkout.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\User\\checkout.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\checkout.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\User\\checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-29T11:51:33.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20250703022330_art.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250703022330_art.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250703022330_art.cs",
+              "ToolTip": "C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250703022330_art.cs",
+              "RelativeToolTip": "..\\..\\..\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250703022330_art.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T02:23:30.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\AppUser.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Models\\Data\\AppUser.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\AppUser.cs",
+              "RelativeToolTip": "Online Art Gallery\\Models\\Data\\AppUser.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-23T18:50:30.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20250702120937_art.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702120937_art.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702120937_art.cs",
+              "ToolTip": "C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702120937_art.cs",
+              "RelativeToolTip": "..\\..\\..\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702120937_art.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T12:09:37.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductList.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\ProductList.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Admin\\ProductList.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\ProductList.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Admin\\ProductList.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T03:35:58.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20250702040854_art.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702040854_art.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702040854_art.cs",
+              "ToolTip": "C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702040854_art.cs",
+              "RelativeToolTip": "..\\..\\..\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702040854_art.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T04:08:55.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "20250702033723_art.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702033723_art.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702033723_art.cs",
+              "ToolTip": "C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702033723_art.cs",
+              "RelativeToolTip": "..\\..\\..\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702033723_art.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T03:37:23.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-16T06:40:47.035Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-02T03:00:45.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T03:05:38.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20250702024908_art.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702024908_art.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702024908_art.cs",
+              "ToolTip": "C:\\Users\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702024908_art.cs",
+              "RelativeToolTip": "..\\..\\..\\user\\Downloads\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250702024908_art.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T02:49:08.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\detail.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\User\\detail.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\detail.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\User\\detail.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-29T11:55:09.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ContactSubmissions.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\ContactSubmissions.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Admin\\ContactSubmissions.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\ContactSubmissions.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Admin\\ContactSubmissions.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAiwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-29T03:21:46.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ContactMessage.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\ContactMessage.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Admin\\ContactMessage.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\ContactMessage.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Admin\\ContactMessage.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwCMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-28T12:08:07.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "UsersList.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\UsersList.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Admin\\UsersList.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\UsersList.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Admin\\UsersList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-29T03:07:39.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\Details.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Admin\\Details.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\Details.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Admin\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-28T12:26:13.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Admin\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Admin\\Edit.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Admin\\Edit.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwCkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-28T12:20:25.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\Role.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Models\\Data\\Role.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\Role.cs",
+              "RelativeToolTip": "Online Art Gallery\\Models\\Data\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T07:23:01.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "RegisterConfirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\RegisterConfirmation.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\RegisterConfirmation.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\RegisterConfirmation.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\RegisterConfirmation.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T21:43:44.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\contact.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\User\\contact.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\User\\contact.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\User\\contact.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAowE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-24T10:08:56.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\contact.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Home\\contact.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\contact.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Home\\contact.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAowE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T12:42:48.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\user\\Desktop\\admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\admin\\Index.cshtml",
+              "RelativeToolTip": "..\\..\\..\\user\\Desktop\\admin\\Index.cshtml",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T02:54:59.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-25T07:17:52.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T02:06:16.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Areas\\Identity\\Pages\\Error.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Error.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Areas\\Identity\\Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-27T02:34:00.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAQwFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T09:45:35.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-16T06:52:32.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "table.cshtml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\eproj\\e_project\\Online Art Gallery\\Online Art Gallery\\Views\\Admin\\table.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\user\\Desktop\\eproj\\e_project\\Online Art Gallery\\Online Art Gallery\\Views\\Admin\\table.cshtml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\eproj\\e_project\\Online Art Gallery\\Online Art Gallery\\Views\\Admin\\table.cshtml",
+              "RelativeToolTip": "..\\..\\..\\user\\Desktop\\eproj\\e_project\\Online Art Gallery\\Online Art Gallery\\Views\\Admin\\table.cshtml",
+              "ViewState": "AgIAAIQAAADg2YmNMjgiwAEBAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-26T16:04:41.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ConfirmEmail.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "RelativeToolTip": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA9wDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T07:00:59.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "20250625061228_ninit-mig.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\CRUD(H)\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250625061228_ninit-mig.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\DELL\\Desktop\\CRUD(H)\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250625061228_ninit-mig.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\CRUD(H)\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250625061228_ninit-mig.cs",
+              "RelativeToolTip": "..\\..\\..\\DELL\\Desktop\\CRUD(H)\\Online Art Gallery\\Online Art Gallery\\Migrations\\20250625061228_ninit-mig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T06:12:29.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "LoginWith2fa.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\LoginWith2fa.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\LoginWith2fa.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Areas\\Identity\\Pages\\Account\\LoginWith2fa.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Areas\\Identity\\Pages\\Account\\LoginWith2fa.cshtml",
+              "ViewState": "AgIAAAgAAABQZmZmZmYkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-24T11:10:52.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\checkout.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Home\\checkout.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\checkout.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Home\\checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-17T12:40:47.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "EmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\EmailSender.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Models\\Data\\EmailSender.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\Data\\EmailSender.cs",
+              "RelativeToolTip": "Online Art Gallery\\Models\\Data\\EmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T07:21:06.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "Online Art Gallery\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "Online Art Gallery\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-06-13T06:45:29.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Online Art Gallery\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Online Art Gallery\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-06-22T14:51:02.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "blog.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\blog.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Home\\blog.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\blog.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Home\\blog.cshtml",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAAAP8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-16T07:23:40.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "blog_detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\blog_detail.cshtml",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Views\\Home\\blog_detail.cshtml",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Views\\Home\\blog_detail.cshtml",
+              "RelativeToolTip": "Online Art Gallery\\Views\\Home\\blog_detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-16T07:24:42.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\DELL\\Downloads\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "..\\..\\..\\DELL\\Downloads\\Views\\Home\\Index.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-15T21:20:03.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Online Art Gallery\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\AK SYSTEM\\Desktop\\Online Art Gallery(Final)\\Online Art Gallery\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Online Art Gallery\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T20:48:23.6Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
